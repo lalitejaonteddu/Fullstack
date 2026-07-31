@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>S2-R Timetable</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 30px;
+  }
+  .table-wrap {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    padding: 10px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+  }
+  th, td {
+    border: 1px solid #333;
+    text-align: center;
+    padding: 8px 4px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  th {
+    background: #fff;
+  }
+  .section-cell {
+    background: #ffff00;
+  }
+  .time-header {
+    background: #fff;
+  }
+  .short-break {
+    background: #e8d7dc;
+  }
+  .lunch-break {
+    background: #e8d7dc;
+  }
+  .aecd { background: #4aa3df; color: #000; }
+  .ml-l { background: #b7ceb0; }
+  .ml-p { background: #b7ceb0; }
+  .ml-s { background: #b7ceb0; }
+  .sp { background: #e8b98a; }
+  .sports { background: #cdf0e6; }
+  .fswd { background: #d6c8ee; }
+  .jl { background: #f0a93d; }
+  .coding { background: #4fd44f; }
+  .pbl { background: #b565d8; color: #fff; }
+  .library { background: #fff; }
+  .mentor { background: #f5e06e; }
+</style>
+</head>
+<body>
+
+<div class="table-wrap">
+<table>
+  <tr>
+    <th>Section</th>
+    <th>Time/ Day</th>
+    <th class="time-header">8:15AM<br>9:05 AM</th>
+    <th class="time-header">9:05AM<br>9:55AM</th>
+    <th class="short-break">9.55AM<br>10.10AM</th>
+    <th class="time-header">10.10AM<br>11.00 AM</th>
+    <th class="time-header">11.00 AM<br>11:50 PM</th>
+    <th class="lunch-break">11:50AM<br>12.45 PM</th>
+    <th class="time-header">12:45AM<br>1.30 PM</th>
+    <th class="time-header">1.30 PM<br>2.20 PM</th>
+    <th class="time-header">2.20PM<br>3.10 PM</th>
+    <th class="time-header">3.10PM<br>4.00 PM</th>
+  </tr>
+
+  <tr>
+    <td class="section-cell" rowspan="6">S2-R<br>H2 12</td>
+    <td>MON</td>
+    <td class="ml-l" colspan="2">ML(L)</td>
+    <td rowspan="6" class="short-break">Short<br>Break</td>
+    <td class="sp" colspan="2">SP-(S)</td>
+    <td rowspan="6" class="lunch-break">Lunch<br>Break</td>
+    <td class="jl" colspan="2">JL(P)</td>
+    <td class="pbl">PBL</td>
+    <td class="pbl">PBL</td>
+  </tr>
+
+  <tr>
+    <td>TUE</td>
+    <td class="sp" colspan="2">SP-(L)</td>
+    <td class="fswd" colspan="2">FSWD(S)</td>
+    <td class="ml-s" colspan="2">ML(S)</td>
+    <td class="fswd">FSWD(P)</td>
+    <td class="fswd">FSWD(P)</td>
+  </tr>
+
+  <tr>
+    <td>WED</td>
+    <td class="ml-p" colspan="2">ML(P)</td>
+    <td class="sports" colspan="2">SPORTS</td>
+    <td class="aecd" colspan="2">AECD(S)</td>
+    <td class="coding">CODING</td>
+    <td class="coding">CODING</td>
+  </tr>
+
+  <tr>
+    <td>THR</td>
+    <td class="aecd" colspan="2">AECD(P)</td>
+    <td class="sp" colspan="2">SP-(P)</td>
+    <td class="library" colspan="2">LIBRARY</td>
+    <td class="aecd">AECD(S)</td>
+    <td class="aecd">AECD(S)</td>
+  </tr>
+
+  <tr>
+    <td>FRI</td>
+    <td class="fswd" colspan="2">FSWD(P)</td>
+    <td class="aecd" colspan="2">AECD(P)</td>
+    <td class="jl" colspan="2">JL(P)</td>
+    <td class="mentor" colspan="2">MENTOR-MENTEE SESSION</td>
+  </tr>
+
+  <tr>
+    <td>SAT</td>
+    <td class="ml-s" colspan="2">ML(S)</td>
+    <td class="fswd" colspan="2">FSWD(S)</td>
+    <td class="sp" colspan="2">SP-(S)</td>
+    <td class="pbl">PBL</td>
+    <td class="pbl">PBL</td>
+  </tr>
+
+</table>
+</div>
+
+</body>
+</html>
